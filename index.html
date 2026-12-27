@@ -409,7 +409,7 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .polaroid figcaption{padding-top:.9rem;text-align:center}
 .polaroid time{display:block;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-700);font-weight:600}
-.polaroid figcaption p{font-family:var(--font-hand);font-size:1.45rem;line-height:1.15;color:var(--ink);margin-top:.25rem;font-weight:500}
+.polaroid figcaption p{font-family:var(--font-hand);font-size:1.3rem;line-height:1.25;color:var(--ink);margin-top:.3rem;font-weight:500}
 .car-controls{display:flex;align-items:center;justify-content:center;gap:1rem}
 .car-btn{width:46px;height:46px;border-radius:50%;border:2px solid var(--pink-200);background:#fff;color:var(--pink-700);font-size:1.5rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:transform .2s,background .2s;-webkit-tap-highlight-color:transparent}
 .car-btn:hover{background:var(--pink-100);transform:scale(1.08)}
@@ -624,7 +624,7 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
     <a href="#pastel" data-i18n="nav_cake">🎂 Cake</a>
     <a href="#cartas" data-i18n="nav_cards">💌 Cards</a>
     <a href="#juego" data-i18n="nav_game">🎈 Game</a>
-    <a href="#recuerdos" data-i18n="nav_memories">📸 Memories</a>
+    <a href="#recuerdos" data-i18n="nav_memories">📸 Poems</a>
     <a href="#videos" data-i18n="nav_videos">🎬 Videos</a>
   </nav>
 
@@ -772,7 +772,7 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
         <div class="card reveal" role="button" tabindex="0" aria-pressed="false" style="--d:.08s">
           <div class="card-inner">
             <div class="face front"><span class="num">05</span><div class="emoji">🤭</div><h3 data-i18n="c5_title">Fun confession</h3><span class="tap" data-i18n="tap_flip">Tap to flip</span></div>
-            <div class="face back" style="--c1:#d6f1ff;--c2:#b0e0fb"><div class="mini" data-i18n="c5_mini">Shhh… it's a secret</div><p data-i18n="c5_body">Whenever there are fries around, someone is definitely sneaking a few—and never planning to stop. 🍟</p></div>
+            <div class="face back" style="--c1:#d6f1ff;--c2:#b0e0fb"><div class="mini" data-i18n="c5_mini">Shhh… it's a secret</div><p data-i18n="c5_body">You cry out of happiness, yet others think it’s out of sadness; in reality, you are crying because you are so happy. 🌹</p></div>
           </div>
         </div>
 
@@ -818,14 +818,14 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
     </div>
   </section>
 
-  <!-- ===================== 6) GALERÍA / LÍNEA DE TIEMPO ===================== -->
+  <!-- ===================== 6) GALERÍA / POEMAS EN FOTOS ===================== -->
   <section id="recuerdos" class="gallery-sec">
     <div class="container">
       <div class="sec-head reveal">
-        <span class="eyebrow" data-i18n="gal_eyebrow">Timeline</span>
-        <h2 class="sec-title" data-i18n="gal_title">Great memories</h2>
+        <span class="eyebrow" data-i18n="gal_eyebrow">Verses for you</span>
+        <h2 class="sec-title" data-i18n="gal_title">Poems in frames</h2>
         <div class="divider"></div>
-        <p class="sec-sub" data-i18n="gal_sub">Little moments that bring a smile. Swipe to see them all.</p>
+        <p class="sec-sub" data-i18n="gal_sub">Four glances, four little verses dedicated to your essence.</p>
       </div>
 
       <!-- EDITAR AQUÍ: cada <figure class="polaroid"> es una foto. -->
@@ -836,7 +836,7 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
             <div class="ph"><span>📷</span><b data-i18n="ph1_t">Photo 1</b><small data-i18n="ph_sub">Put your photo here</small></div>
             <img src="ratcha1.jpeg" alt="First memory photo" loading="lazy" onerror="this.remove()">
           </div>
-          <figcaption><time data-i18n="p1_time">Moment 01</time><p data-i18n="p1_cap">Good vibes and unforgettable laughs.</p></figcaption>
+          <figcaption><time data-i18n="p1_time">Verse 01</time><p data-i18n="p1_cap">Like a blossom in the spring,<br>your grace lights up the day,<br>a gentle spark you bring<br>in your own lovely way.</p></figcaption>
         </figure>
 
         <figure class="polaroid" style="--rot:2.5deg">
@@ -844,7 +844,7 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
             <div class="ph"><span>🌅</span><b data-i18n="ph2_t">Photo 2</b><small data-i18n="ph_sub">Put your photo here</small></div>
             <img src="ratcha2.jpeg" alt="Second memory photo" loading="lazy" onerror="this.remove()">
           </div>
-          <figcaption><time data-i18n="p2_time">Moment 02</time><p data-i18n="p2_cap">An epic adventure (and a little chaotic).</p></figcaption>
+          <figcaption><time data-i18n="p2_time">Verse 02</time><p data-i18n="p2_cap">Fire in every glance,<br>bold in every stride,<br>taking on the dance<br>with passion deep inside.</p></figcaption>
         </figure>
 
         <figure class="polaroid" style="--rot:-2deg">
@@ -852,15 +852,15 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
             <div class="ph"><span>🎉</span><b data-i18n="ph3_t">Photo 3</b><small data-i18n="ph_sub">Put your photo here</small></div>
             <img src="ratcha3.jpeg" alt="Third memory photo" loading="lazy" onerror="this.remove()">
           </div>
-          <figcaption><time data-i18n="p3_time">Moment 03</time><p data-i18n="p3_cap">Smiles, cake, and great friends like Weed.</p></figcaption>
+          <figcaption><time data-i18n="p3_time">Verse 03</time><p data-i18n="p3_cap">Beneath the open sky,<br>free as the desert breeze,<br>a charm that catches every eye<br>and puts the soul at ease.</p></figcaption>
         </figure>
 
         <figure class="polaroid" style="--rot:3deg">
           <div class="photo">
             <div class="ph"><span>✨</span><b data-i18n="ph4_t">Photo 4</b><small data-i18n="ph_sub">Put your photo here</small></div>
-            <img src="foto4.jpg" alt="Fourth memory photo" loading="lazy" onerror="this.remove()">
+            <img src="ratcha4.jpeg" alt="Fourth memory photo" loading="lazy" onerror="this.remove()">
           </div>
-          <figcaption><time data-i18n="p4_time">Today &amp; always</time><p data-i18n="p4_cap">And the best part: everything still ahead.</p></figcaption>
+          <figcaption><time data-i18n="p4_time">Today &amp; always</time><p data-i18n="p4_cap">In the quiet of your eyes<br>a thousand dreams await,<br>may life with sunny skies<br>always be kind and great.</p></figcaption>
         </figure>
 
       </div>
@@ -901,7 +901,7 @@ body.revealed .music-btn{opacity:1;transform:none;pointer-events:auto}
         <figure class="video-card">
           <div class="video-wrap">
             <video controls playsinline preload="metadata" poster="poster2.jpg">
-              <source src="video2.mp4" type="video/mp4">
+              <source src="vid2.mp4" type="video/mp4">
             </video>
           </div>
           <figcaption>
@@ -982,7 +982,7 @@ const I18N = {
     nav_cake: '🎂 Cake',
     nav_cards: '💌 Cards',
     nav_game: '🎈 Game',
-    nav_memories: '📸 Memories',
+    nav_memories: '📸 Poems',
     nav_videos: '🎬 Videos',
     hero_eyebrow: '✦ Today is a very special day ✦',
     hero_pill: `🎂 Celebrating <b>${CONFIG.age}</b> amazing years!`,
@@ -1022,14 +1022,14 @@ const I18N = {
     btn_start: 'Start!',
     btn_again: 'Play again',
     btn_coupon: 'See my coupon 🎟️',
-    gal_eyebrow: 'Timeline',
-    gal_title: 'Great memories',
-    gal_sub: 'Little moments that bring a smile. Swipe to see them all.',
+    gal_eyebrow: 'Verses for you',
+    gal_title: 'Poems in frames',
+    gal_sub: 'Four glances, four little verses dedicated to your essence.',
     ph1_t: 'Photo 1', ph2_t: 'Photo 2', ph3_t: 'Photo 3', ph4_t: 'Photo 4', ph_sub: 'Put your photo here',
-    p1_time: 'Moment 01', p1_cap: 'Good vibes and unforgettable laughs.',
-    p2_time: 'Moment 02', p2_cap: 'An epic adventure (and a little chaotic).',
-    p3_time: 'Moment 03', p3_cap: 'Smiles, cake, and great friends like Weed.',
-    p4_time: 'Today & always', p4_cap: 'And the best part: everything still ahead.',
+    p1_time: 'Verse 01', p1_cap: 'Like a blossom in the spring,<br>your grace lights up the day,<br>a gentle spark you bring<br>in your own lovely way.',
+    p2_time: 'Verse 02', p2_cap: 'Fire in every glance,<br>bold in every stride,<br>taking on the dance<br>with passion deep inside.',
+    p3_time: 'Verse 03', p3_cap: 'Beneath the open sky,<br>free as the desert breeze,<br>a charm that catches every eye<br>and puts the soul at ease.',
+    p4_time: 'Today & always', p4_cap: 'In the quiet of your eyes<br>a thousand dreams await,<br>may life with sunny skies<br>always be kind and great.',
     vid_eyebrow: 'Special clips',
     vid_title: 'Moments on video',
     vid_sub: `A couple of clips saved just for your ${CONFIG.age}th birthday.`,
@@ -1062,7 +1062,7 @@ const I18N = {
     nav_cake: '🎂 Pastel',
     nav_cards: '💌 Cartas',
     nav_game: '🎈 Juego',
-    nav_memories: '📸 Recuerdos',
+    nav_memories: '📸 Poemas',
     nav_videos: '🎬 Videos',
     hero_eyebrow: '✦ Hoy es un día muy especial ✦',
     hero_pill: `🎂 ¡Celebrando tus increíbles <b>${CONFIG.age}</b> años!`,
@@ -1102,14 +1102,14 @@ const I18N = {
     btn_start: '¡Empezar!',
     btn_again: 'Jugar otra vez',
     btn_coupon: 'Ver mi cupón 🎟️',
-    gal_eyebrow: 'Línea de tiempo',
-    gal_title: 'Grandes recuerdos',
-    gal_sub: 'Pequeños momentos que sacan una sonrisa. Desliza para verlos todos.',
+    gal_eyebrow: 'Versos para ti',
+    gal_title: 'Poemas en fotos',
+    gal_sub: 'Cuatro miradas, cuatro pequeños versos dedicados a tu esencia.',
     ph1_t: 'Foto 1', ph2_t: 'Foto 2', ph3_t: 'Foto 3', ph4_t: 'Foto 4', ph_sub: 'Pon aquí tu foto',
-    p1_time: 'Momento 01', p1_cap: 'Buenas vibras y risas inolvidables.',
-    p2_time: 'Momento 02', p2_cap: 'Una aventura épica (y un poquito caótica).',
-    p3_time: 'Momento 03', p3_cap: 'Sonrisas, pastel y grandes amigos como Weed.',
-    p4_time: 'Hoy y siempre', p4_cap: 'Y lo mejor: todo lo que nos falta por vivir.',
+    p1_time: 'Verso 01', p1_cap: 'Como flor en primavera,<br>tu dulzura ilumina el día,<br>una belleza sincera<br>llena de paz y armonía.',
+    p2_time: 'Verso 02', p2_cap: 'Fuerza en la mirada,<br>fuego en el caminar,<br>con alma apasionada,<br>nacida para brillar.',
+    p3_time: 'Verso 03', p3_cap: 'Bajo el cielo despejado,<br>libre como el viento vas,<br>un encanto inesperado<br>que no se olvida jamás.',
+    p4_time: 'Hoy y siempre', p4_cap: 'En la calma de tus ojos<br>hay mil sueños por cumplir,<br>que la vida sin enojos<br>te haga siempre sonreír.',
     vid_eyebrow: 'Clips especiales',
     vid_title: 'Momentos en video',
     vid_sub: `Un par de videos guardados para tus ${CONFIG.age} años.`,
